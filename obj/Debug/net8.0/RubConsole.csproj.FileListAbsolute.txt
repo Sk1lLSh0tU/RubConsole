@@ -1,0 +1,14 @@
+F:\Git\RubConsole\bin\Debug\net8.0\RubConsole.exe
+F:\Git\RubConsole\bin\Debug\net8.0\RubConsole.deps.json
+F:\Git\RubConsole\bin\Debug\net8.0\RubConsole.runtimeconfig.json
+F:\Git\RubConsole\bin\Debug\net8.0\RubConsole.dll
+F:\Git\RubConsole\bin\Debug\net8.0\RubConsole.pdb
+F:\Git\RubConsole\obj\Debug\net8.0\RubConsole.GeneratedMSBuildEditorConfig.editorconfig
+F:\Git\RubConsole\obj\Debug\net8.0\RubConsole.AssemblyInfoInputs.cache
+F:\Git\RubConsole\obj\Debug\net8.0\RubConsole.AssemblyInfo.cs
+F:\Git\RubConsole\obj\Debug\net8.0\RubConsole.csproj.CoreCompileInputs.cache
+F:\Git\RubConsole\obj\Debug\net8.0\RubConsole.dll
+F:\Git\RubConsole\obj\Debug\net8.0\refint\RubConsole.dll
+F:\Git\RubConsole\obj\Debug\net8.0\RubConsole.pdb
+F:\Git\RubConsole\obj\Debug\net8.0\RubConsole.genruntimeconfig.cache
+F:\Git\RubConsole\obj\Debug\net8.0\ref\RubConsole.dll
